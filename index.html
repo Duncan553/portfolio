@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duncan Wachira | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header Section ===== -->
+  <header>
+    <nav>
+      <h1>Duncan Wachira</h1>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== About Me Section ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a tech student passionate about web development, problem-solving, and building interactive applications.
+      I enjoy creating projects that combine creativity with functionality, such as web-based calculators, portfolio websites,
+      and other tools that help users in their daily tasks. My goal is to continually learn and apply modern technologies
+      to develop user-friendly and efficient web solutions.
+    </p>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>JavaScript Calculator</h3>
+        <p>
+          A fully interactive web-based calculator that performs addition, subtraction, multiplication, and division.
+          It keeps a history of all calculations and demonstrates my ability to implement JavaScript logic and dynamic UI updates.
+        </p>
+        <a href="https://github.com/Duncan553/calculator" target="_blank">View Project on GitHub</a>
+      </div>
+    </div>
+
+    <!-- ===== Live Calculator Demo ===== -->
+    <div class="calculator-demo">
+      <h3>Try the Calculator</h3>
+      <div class="calculator-container">
+        <input type="text" id="display" disabled placeholder="0">
+        <div class="buttons">
+          <button class="num" data-num="7">7</button>
+          <button class="num" data-num="8">8</button>
+          <button class="num" data-num="9">9</button>
+          <button class="operator" data-op="/">÷</button>
+
+          <button class="num" data-num="4">4</button>
+          <button class="num" data-num="5">5</button>
+          <button class="num" data-num="6">6</button>
+          <button class="operator" data-op="*">×</button>
+
+          <button class="num" data-num="1">1</button>
+          <button class="num" data-num="2">2</button>
+          <button class="num" data-num="3">3</button>
+          <button class="operator" data-op="-">−</button>
+
+          <button class="num" data-num="0">0</button>
+          <button id="clear">C</button>
+          <button id="equals">=</button>
+          <button class="operator" data-op="+">+</button>
+        </div>
+
+        <div class="history-container">
+          <h4>Calculation History</h4>
+          <ul id="history-list">
+            <li>No calculations yet.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:duncan@example.com">duncan@example.com</a></p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 Duncan Wachira. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>
